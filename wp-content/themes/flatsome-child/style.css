@@ -1,0 +1,65 @@
+/*
+Theme Name: Flatsome Child
+Description: This is a child theme for Flatsome Theme
+Author: UX Themes
+Template: flatsome
+Version: 3.0
+*/
+
+/*************** ADD CUSTOM CSS HERE.   ***************/
+
+/* UI text follows the sample: Plus Jakarta Sans. Display titles use Roboto Condensed. */
+html,
+body,
+button,
+input,
+select,
+textarea,
+.nav > li > a,
+.nav-dropdown > li > a,
+.button,
+.woocommerce,
+.ux-menu,
+.ux-menu-link,
+.ux-menu-title {
+  font-family: "Plus Jakarta Sans", Arial, sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Roboto Condensed", Arial, sans-serif !important;
+}
+
+.thai-van-language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.thai-van-language-switcher a,
+.thai-van-language-switcher .is-active {
+  color: inherit;
+  text-decoration: none;
+}
+
+.thai-van-language-switcher .is-active {
+  color: #8be04a;
+}
+
+
+@media only screen and (max-width: 48em) {
+/*************** ADD MOBILE ONLY CSS HERE  ***************/
+
+
+}
+
+
+

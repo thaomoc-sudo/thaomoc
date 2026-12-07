@@ -1,0 +1,403 @@
+.single-product {
+  background: #fbfaf6;
+}
+
+.single-product .shop-page-title,
+.single-product .tv-product-sidebar,
+.single-product #product-sidebar,
+.single-product .price,
+.single-product .price-wrapper,
+.single-product .product-summary .woocommerce-product-rating,
+.single-product .product-info .product-title,
+.single-product .product-info .is-divider,
+.single-product .product-info .woocommerce-breadcrumb,
+.single-product .product-info .next-prev-thumbs,
+.single-product .product-short-description,
+.single-product .product_meta,
+.single-product .share-icons,
+.single-product .social-icons,
+.single-product .image-tools,
+.single-product .zoom-button,
+.single-product .product-gallery .flickity-button {
+  display: none !important;
+}
+
+.single-product .product-main,
+.single-product .product-container,
+.single-product .product-footer > .container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.tv-product-hero {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-bottom: 28px;
+  padding: 42px 0 34px;
+  background: #f4f1ea;
+  border-bottom: 1px solid rgba(28, 25, 23, 0.08);
+}
+
+.tv-product-hero-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.tv-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: rgba(28, 25, 23, 0.48);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.tv-crumbs a {
+  color: inherit;
+}
+
+.tv-crumbs a:hover {
+  color: #16743b;
+}
+
+.tv-product-hero .tv-eyebrow,
+.single-product .tv-eyebrow {
+  margin: 0;
+  color: #16743b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.tv-product-hero h1 {
+  max-width: 16ch;
+  margin: 12px 0 0;
+  color: #1c1917;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1.02;
+}
+
+.single-product .product-gallery {
+  background: transparent;
+}
+
+.single-product .woocommerce-product-gallery,
+.single-product .product-gallery .woocommerce-product-gallery__wrapper {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.single-product .woocommerce-product-gallery img,
+.single-product .product-gallery img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.tv-gallery-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  color: rgba(28, 25, 23, 0.45);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.tv-buy-spec {
+  margin: 0;
+  color: rgba(28, 25, 23, 0.5);
+  font-size: 14px;
+}
+
+.tv-buy-title {
+  margin: 6px 0 0;
+  color: #1c1917;
+  font-size: clamp(28px, 3vw, 34px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.tv-buy-blurb {
+  margin: 12px 0 0;
+  color: rgba(28, 25, 23, 0.72);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.tv-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  margin: 18px 0;
+  padding: 14px 0;
+  border-top: 1px solid rgba(28, 25, 23, 0.1);
+  border-bottom: 1px solid rgba(28, 25, 23, 0.1);
+}
+
+.tv-price-row span,
+.tv-price-row em {
+  color: rgba(28, 25, 23, 0.5);
+  font-size: 13px;
+  font-style: normal;
+}
+
+.tv-price-row span {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.tv-price-row strong {
+  color: #16743b;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.tv-checks {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.tv-checks li {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+  color: rgba(28, 25, 23, 0.82);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.tv-checks .tv-svg {
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  color: #16743b;
+  flex: 0 0 16px;
+}
+
+.single-product .tv-call-now,
+.single-product .tv-order,
+.single-product .single_add_to_cart_button {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 54px;
+  margin: 8px 0;
+  border: 0 !important;
+  border-radius: 2px !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.single-product .tv-call-now .tv-svg,
+.single-product .tv-order .tv-svg {
+  width: 16px;
+  height: 16px;
+}
+
+.single-product .tv-call-now {
+  background: #16743b !important;
+  color: #fff !important;
+}
+
+.single-product .tv-order,
+.single-product .single_add_to_cart_button {
+  background: #9a7b45 !important;
+  color: #fff !important;
+}
+
+.tv-order-note {
+  margin: 8px 0 0;
+  color: rgba(28, 25, 23, 0.5);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.single-product .woocommerce-tabs {
+  max-width: 760px;
+  margin-top: 28px;
+  background: transparent;
+}
+
+.single-product .woocommerce-tabs ul.tabs {
+  border-bottom: 1px solid #e7e1d8;
+  background: transparent;
+  padding-left: 0;
+}
+
+.single-product .woocommerce-tabs ul.tabs li {
+  background: transparent;
+  border: 0;
+}
+
+.single-product .woocommerce-tabs ul.tabs li a {
+  color: rgba(28, 25, 23, 0.5);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.single-product .woocommerce-tabs ul.tabs li.active a {
+  color: #16743b;
+  box-shadow: inset 0 -2px 0 #16743b;
+}
+
+.single-product .woocommerce-Tabs-panel {
+  padding-top: 18px;
+  color: rgba(28, 25, 23, 0.78);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.single-product .related {
+  margin-top: 28px;
+  padding: 36px 0 10px;
+  border-top: 1px solid rgba(28, 25, 23, 0.08);
+}
+
+.tv-related-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.single-product .related .product-section-title {
+  margin: 0;
+  color: #1c1917;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.tv-related-all {
+  color: #16743b;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.single-product .related .product-small,
+.single-product .related .box {
+  background: #fff;
+  border: 1px solid rgba(22, 116, 59, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(21, 63, 39, 0.06);
+  overflow: hidden;
+}
+
+.single-product .related .box-image {
+  background: #fff;
+}
+
+.single-product .related .box-image img {
+  aspect-ratio: 1/1;
+  object-fit: contain;
+  padding: 12px;
+}
+
+.single-product .related .box-text {
+  padding: 4px 16px 16px;
+}
+
+.single-product .related .price,
+.single-product .related .star-rating,
+.single-product .related .quick-view,
+.single-product .related .badge,
+.single-product .related .out-of-stock-label {
+  display: none !important;
+}
+
+.single-product .related .product-cat,
+.single-product .related .category {
+  color: #16743b;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.single-product .related .name,
+.single-product .related .product-title,
+.single-product .related .woocommerce-loop-product__title {
+  color: #153f27;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.single-product .related .row {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0;
+}
+
+.single-product .related .product-small.col {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.single-product .related .button,
+.single-product .related .add_to_cart_button,
+.single-product .related .product_type_simple,
+.single-product .related .tv-loop-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 32px);
+  min-height: 40px;
+  margin: 12px 16px 0;
+  background: #16743b !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+@media (min-width: 850px) {
+  .single-product .product-gallery.col {
+    width: 58% !important;
+    max-width: 58% !important;
+    flex: 0 0 58%;
+  }
+  .single-product .product-info.summary {
+    width: 42% !important;
+    max-width: 42% !important;
+    flex: 0 0 42%;
+    padding-left: 36px;
+  }
+}
+@media (max-width: 849px) {
+  .single-product div.product {
+    display: block;
+  }
+  .tv-product-hero h1 {
+    max-width: none;
+  }
+  .single-product .related .product-section-title {
+    font-size: 26px;
+  }
+  .single-product .related .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
